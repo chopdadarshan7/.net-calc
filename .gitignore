@@ -1,0 +1,23 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio temporary files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider files
+.idea/
+*.sln.iml
+
+# OS files
+.DS_Store
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Visual Studio Code settings
+.vscode/
